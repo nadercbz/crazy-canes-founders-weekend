@@ -1,0 +1,226 @@
+{
+ "founders_card_vorne": {
+  "titel": "Founders Card, Vorderseite",
+  "gruppe": "Karten und Bänder",
+  "w": 89.6,
+  "h": 58,
+  "einheit": "mm",
+  "info": "85,6 x 54 mm (Scheckkarte, PVC), 2 mm Beschnitt. Nummern 001 bis 100 als variable Daten in der Druckerei."
+ },
+ "founders_card_hinten": {
+  "titel": "Founders Card, Rückseite",
+  "gruppe": "Karten und Bänder",
+  "w": 89.6,
+  "h": 58,
+  "einheit": "mm",
+  "info": "Rückseite mit Feldern für Name und einen individuellen Code (Einlöse Kontrolle)."
+ },
+ "einlassband": {
+  "titel": "Einlassband (Tyvek), nummeriert",
+  "gruppe": "Karten und Bänder",
+  "w": 254,
+  "h": 25,
+  "einheit": "mm",
+  "info": "254 x 25 mm Tyvek mit Klebeverschluss links. Fortlaufend nummeriert 0001 bis 1000."
+ },
+ "schlangen_pass_vorne": {
+  "titel": "Schlangen Pass, Vorderseite",
+  "gruppe": "Karten und Bänder",
+  "w": 109,
+  "h": 152,
+  "einheit": "mm",
+  "info": "DIN A6 (105 x 148 mm) plus 2 mm Beschnitt. Wird beim Einlass in die Schlange mit dem Band ausgegeben."
+ },
+ "schlangen_pass_hinten": {
+  "titel": "Schlangen Pass, Rückseite",
+  "gruppe": "Karten und Bänder",
+  "w": 109,
+  "h": 152,
+  "einheit": "mm",
+  "info": "Rückseite mit drei Stempelfeldern für die Belohnungen nach 2, 6 und 12 Stunden."
+ },
+ "plakat_founders": {
+  "titel": "Plakat A1: Wer zuerst kommt, isst ein Jahr",
+  "gruppe": "Plakate",
+  "w": 594,
+  "h": 841,
+  "einheit": "mm",
+  "info": "DIN A1 (594 x 841 mm) für Schaufenster und genehmigte Flächen. Auch als A0 skalierbar (Faktor 1,414)."
+ },
+ "plakat_creator_clash": {
+  "titel": "Plakat A1: Creator Clash",
+  "gruppe": "Plakate",
+  "w": 594,
+  "h": 841,
+  "einheit": "mm",
+  "info": "Boxkampf Plakat für Freitag. Teamnamen können als Streifen darunter ergänzt werden."
+ },
+ "plakat_dance_day": {
+  "titel": "Plakat A1: Crazy Dance Day",
+  "gruppe": "Plakate",
+  "w": 594,
+  "h": 841,
+  "einheit": "mm",
+  "info": "Plakat für Samstag. Mit Uhrzeiten, die im Ablaufplan stehen."
+ },
+ "schild_camp_regeln": {
+  "titel": "Schild A2: Camp Zone Regeln",
+  "gruppe": "Camp Zone",
+  "w": 420,
+  "h": 594,
+  "einheit": "mm",
+  "info": "DIN A2 (420 x 594 mm), wetterfest auf Forex oder Alu Dibond."
+ },
+ "schild_stufen": {
+  "titel": "Schild A2: Wer was bekommt",
+  "gruppe": "Camp Zone",
+  "w": 420,
+  "h": 594,
+  "einheit": "mm",
+  "info": "Zeigt die Stufen nach Platz in der Schlange. Gilt je Tag."
+ },
+ "schild_lotto_appell": {
+  "titel": "Tafel A2: Appell und Lotto (beschreibbar)",
+  "gruppe": "Camp Zone",
+  "w": 420,
+  "h": 594,
+  "einheit": "mm",
+  "info": "Weiße Felder als beschreibbare Folie (Whiteboard Folie) oder Magnettafel."
+ },
+ "boden_schlange": {
+  "titel": "Bodenaufkleber Ø 60 cm: Hier beginnt die Schlange",
+  "gruppe": "Camp Zone",
+  "w": 600,
+  "h": 600,
+  "einheit": "mm",
+  "info": "Rund Ø 600 mm, rutschfeste Bodenfolie (R9 oder R10) für den Außenbereich."
+ },
+ "creator_box_banderole": {
+  "titel": "Creator Box: Banderole (Vorlage)",
+  "gruppe": "Verpackung",
+  "w": 324,
+  "h": 74,
+  "einheit": "mm",
+  "info": "Banderole 320 x 70 mm plus 2 mm Beschnitt, um die Tender Box gelegt. Maße an die echte Box anpassen. Pro Team eine Version mit eigenem Namen."
+ },
+ "creator_box_sticker": {
+  "titel": "Creator Box: Siegel Sticker Ø 90 mm",
+  "gruppe": "Verpackung",
+  "w": 94,
+  "h": 94,
+  "einheit": "mm",
+  "info": "Rundsticker Ø 90 mm als Siegel auf jeder Creator Box. Nummer 1 bis 8 je Team."
+ },
+ "founders_wall": {
+  "titel": "Founders Wall (100 Plaketten)",
+  "gruppe": "Laden",
+  "w": 2000,
+  "h": 1200,
+  "einheit": "mm",
+  "info": "Wandmotiv 2 x 1,2 m (skalierbar). Die 100 Plaketten als einzelne Gravur Schilder oder Folie, Namen werden nach dem Wochenende eingesetzt."
+ },
+ "flyer_vorne": {
+  "titel": "Flyer A6, Vorderseite",
+  "gruppe": "Print",
+  "w": 109,
+  "h": 152,
+  "einheit": "mm",
+  "info": "DIN A6 plus 2 mm Beschnitt, 4/4 farbig, 300 g Bilderdruck."
+ },
+ "flyer_hinten": {
+  "titel": "Flyer A6, Rückseite",
+  "gruppe": "Print",
+  "w": 109,
+  "h": 152,
+  "einheit": "mm",
+  "info": "Rückseite mit Ablauf beider Tage und QR Feld (Link auf Regeln und Countdown einsetzen)."
+ },
+ "einladung_creator": {
+  "titel": "Einladung Creator Clash (A6 quer)",
+  "gruppe": "Print",
+  "w": 152,
+  "h": 109,
+  "einheit": "mm",
+  "info": "Gedruckt als Karte im Creator Paket oder digital verschickt."
+ },
+ "shirt_vorne": {
+  "titel": "Founders Shirt, Vorderseite",
+  "gruppe": "Merch",
+  "w": 300,
+  "h": 380,
+  "einheit": "mm",
+  "info": "Druckfläche 300 x 380 mm, Siebdruck auf rotem oder braunem Shirt. Transparenter Hintergrund."
+ },
+ "shirt_hinten": {
+  "titel": "Founders Shirt, Rückseite",
+  "gruppe": "Merch",
+  "w": 300,
+  "h": 380,
+  "einheit": "mm",
+  "info": "Rückenmotiv nur für alle mit 12 Stunden Stempel."
+ },
+ "decke": {
+  "titel": "Crazy Decke (Fleece)",
+  "gruppe": "Merch",
+  "w": 1300,
+  "h": 1700,
+  "einheit": "mm",
+  "info": "Fleecedecke 130 x 170 cm, Allover Druck. Ausgabe nach 6 Stunden in der Schlange."
+ },
+ "thermobecher": {
+  "titel": "Thermobecher Druck (Abwicklung)",
+  "gruppe": "Merch",
+  "w": 230,
+  "h": 95,
+  "einheit": "mm",
+  "info": "Abwicklung 230 x 95 mm, Maß an das Bechermodell des Herstellers anpassen."
+ },
+ "screen_schaufenster": {
+  "titel": "Screen im Schaufenster: Live und Zähler",
+  "gruppe": "Screens",
+  "w": 1920,
+  "h": 1080,
+  "einheit": "px",
+  "info": "1920 x 1080 px. Live Bild links (OBS Szene), Zähler und Tafeln rechts. Zahlen sind Beispielwerte."
+ },
+ "screen_rangliste": {
+  "titel": "Screen: Creator Box Battle Rangliste",
+  "gruppe": "Screens",
+  "w": 1920,
+  "h": 1080,
+  "einheit": "px",
+  "info": "1920 x 1080 px für den Bildschirm im Laden. Zahlen kommen aus der Kasse (Artikel je Team), hier Beispielwerte."
+ },
+ "story_founders": {
+  "titel": "Story 9:16: Founders Ankündigung",
+  "gruppe": "Social Media",
+  "w": 1080,
+  "h": 1920,
+  "einheit": "px",
+  "info": "1080 x 1920 px. Unten 250 px frei lassen für Instagram und TikTok Bedienelemente."
+ },
+ "story_team_reveal": {
+  "titel": "Story 9:16: Team Reveal (Vorlage)",
+  "gruppe": "Social Media",
+  "w": 1080,
+  "h": 1920,
+  "einheit": "px",
+  "info": "Vorlage für die acht Team Reveals im Countdown. Fotos und Handles je Team einsetzen."
+ },
+ "story_countdown": {
+  "titel": "Story 9:16: Countdown (Vorlage)",
+  "gruppe": "Social Media",
+  "w": 1080,
+  "h": 1920,
+  "einheit": "px",
+  "info": "Zahl pro Tag austauschen (16 bis 1)."
+ },
+ "post_founders": {
+  "titel": "Feed Post 4:5: Founders Card",
+  "gruppe": "Social Media",
+  "w": 1080,
+  "h": 1350,
+  "einheit": "px",
+  "info": "1080 x 1350 px für Instagram Feed."
+ }
+}
