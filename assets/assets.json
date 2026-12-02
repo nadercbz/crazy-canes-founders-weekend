@@ -5,7 +5,7 @@
   "w": 89.6,
   "h": 58,
   "einheit": "mm",
-  "info": "85,6 x 54 mm (Scheckkarte, PVC), 2 mm Beschnitt. Nummern 001 bis 100 als variable Daten in der Druckerei."
+  "info": "85,6 x 54 mm (Scheckkarte, PVC), 2 mm Beschnitt. Nummern 001 bis 051 als variable Daten in der Druckerei."
  },
  "founders_card_hinten": {
   "titel": "Founders Card, Rückseite",
@@ -37,7 +37,7 @@
   "w": 109,
   "h": 152,
   "einheit": "mm",
-  "info": "Rückseite mit drei Stempelfeldern für die Belohnungen nach 2, 6 und 12 Stunden."
+  "info": "Rückseite mit drei Stempelfeldern für die Belohnungen nach 2, 6 und 10 Stunden."
  },
  "plakat_founders": {
   "titel": "Plakat A1: Wer zuerst kommt, isst ein Jahr",
@@ -95,29 +95,13 @@
   "einheit": "mm",
   "info": "Rund Ø 600 mm, rutschfeste Bodenfolie (R9 oder R10) für den Außenbereich."
  },
- "creator_box_banderole": {
-  "titel": "Creator Box: Banderole (Vorlage)",
-  "gruppe": "Verpackung",
-  "w": 324,
-  "h": 74,
-  "einheit": "mm",
-  "info": "Banderole 320 x 70 mm plus 2 mm Beschnitt, um die Tender Box gelegt. Maße an die echte Box anpassen. Pro Team eine Version mit eigenem Namen."
- },
- "creator_box_sticker": {
-  "titel": "Creator Box: Siegel Sticker Ø 90 mm",
-  "gruppe": "Verpackung",
-  "w": 94,
-  "h": 94,
-  "einheit": "mm",
-  "info": "Rundsticker Ø 90 mm als Siegel auf jeder Creator Box. Nummer 1 bis 8 je Team."
- },
  "founders_wall": {
-  "titel": "Founders Wall (100 Plaketten)",
+  "titel": "Founders Wall (50 Namen)",
   "gruppe": "Laden",
   "w": 2000,
   "h": 1200,
   "einheit": "mm",
-  "info": "Wandmotiv 2 x 1,2 m (skalierbar). Die 100 Plaketten als einzelne Gravur Schilder oder Folie, Namen werden nach dem Wochenende eingesetzt."
+  "info": "Wandmotiv als Folie, skalierbar (im Budget 1 x 1,2 m). Die Namen werden nach dem Wochenende eingesetzt und neu gedruckt."
  },
  "flyer_vorne": {
   "titel": "Flyer A6, Vorderseite",
@@ -157,7 +141,7 @@
   "w": 300,
   "h": 380,
   "einheit": "mm",
-  "info": "Rückenmotiv nur für alle mit 12 Stunden Stempel."
+  "info": "Rückenmotiv nur für alle mit 10 Stunden Stempel."
  },
  "decke": {
   "titel": "Crazy Decke (Fleece)",
@@ -167,14 +151,6 @@
   "einheit": "mm",
   "info": "Fleecedecke 130 x 170 cm, Allover Druck. Ausgabe nach 6 Stunden in der Schlange."
  },
- "thermobecher": {
-  "titel": "Thermobecher Druck (Abwicklung)",
-  "gruppe": "Merch",
-  "w": 230,
-  "h": 95,
-  "einheit": "mm",
-  "info": "Abwicklung 230 x 95 mm, Maß an das Bechermodell des Herstellers anpassen."
- },
  "screen_schaufenster": {
   "titel": "Screen im Schaufenster: Live und Zähler",
   "gruppe": "Screens",
@@ -183,13 +159,29 @@
   "einheit": "px",
   "info": "1920 x 1080 px. Live Bild links (OBS Szene), Zähler und Tafeln rechts. Zahlen sind Beispielwerte."
  },
- "screen_rangliste": {
-  "titel": "Screen: Creator Box Battle Rangliste",
+ "wahlkarte": {
+  "titel": "Sauce Taufe: Wahlkarte",
+  "gruppe": "Sauce Taufe",
+  "w": 109,
+  "h": 78,
+  "einheit": "mm",
+  "info": "105 x 74 mm (A7 quer) plus 2 mm Beschnitt. Kommt zu jeder Bestellung. Die sechs Namen nach dem Creator Clash eintragen."
+ },
+ "wahlurne_schild": {
+  "titel": "Sauce Taufe: Schild für die Wahlurne (A4)",
+  "gruppe": "Sauce Taufe",
+  "w": 214,
+  "h": 301,
+  "einheit": "mm",
+  "info": "DIN A4 plus 2 mm Beschnitt, auf die Front der Wahlurne am Tresen."
+ },
+ "screen_sauce_taufe": {
+  "titel": "Screen: Zwischenstand Sauce Taufe",
   "gruppe": "Screens",
   "w": 1920,
   "h": 1080,
   "einheit": "px",
-  "info": "1920 x 1080 px für den Bildschirm im Laden. Zahlen kommen aus der Kasse (Artikel je Team), hier Beispielwerte."
+  "info": "1920 x 1080 px für den Bildschirm im Laden und als Story Vorlage. Zahlen sind Beispielwerte."
  },
  "story_founders": {
   "titel": "Story 9:16: Founders Ankündigung",
@@ -205,7 +197,7 @@
   "w": 1080,
   "h": 1920,
   "einheit": "px",
-  "info": "Vorlage für die acht Team Reveals im Countdown. Fotos und Handles je Team einsetzen."
+  "info": "Vorlage für die sechs Team Reveals im Countdown. Fotos und Handles je Team einsetzen."
  },
  "story_countdown": {
   "titel": "Story 9:16: Countdown (Vorlage)",

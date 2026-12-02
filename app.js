@@ -44,22 +44,22 @@
     ["Do 3.12.", "Founders Cards, Bänder, Pass bestellen. Security, Sanitäter, Heizstrahler, Lounge anfragen", "Teaser 2: Cane schaut durchs Schaufenster", "Nader, Betrieb"],
     ["Fr 4.12.", "Creator und Tänzer fest zusagen lassen, Verträge mit Werbekennzeichnung", "Teaser 3: 100 leere Plätze an der Wand", "Nader"],
     ["Sa 5.12.", "Choreo und Sound produzieren", "Teaser 4: Tänzer proben, Gesichter verdeckt", "Tanz Lead"],
-    ["So 6.12.", "Teilnahmebedingungen schreiben und prüfen lassen", "Teaser 5: Zähler läuft auf 100", "Nader"],
-    ["Mo 7.12.", "Plakat Founders ins Schaufenster", "Ankündigung: Die ersten 100 essen ein Jahr umsonst. Regeln als Post und Story", "Social"],
-    ["Di 8.12.", "Merch bestellen: Decken, Becher, Shirts", "Team Reveal 1", "Social"],
-    ["Mi 9.12.", "Druckdaten Plakate, Schilder, Banderolen raus", "Team Reveal 2. Crazy Dance Tutorial mit Sound online", "Tänzer, Social"],
+    ["So 6.12.", "Teilnahmebedingungen schreiben und prüfen lassen", "Teaser 5: Zähler läuft auf 50", "Nader"],
+    ["Mo 7.12.", "Plakat Founders ins Schaufenster", "Ankündigung: Die ersten 50 essen ein Jahr umsonst. Regeln als Post und Story", "Social"],
+    ["Di 8.12.", "Merch bestellen: Decken und Shirts", "Team Reveal 1", "Social"],
+    ["Mi 9.12.", "Druckdaten Plakate, Schilder, Wahlkarten raus", "Team Reveal 2. Crazy Dance Tutorial mit Sound online", "Tänzer, Social"],
     ["Do 10.12.", "Flyer im Berlin Carré, falls freigegeben. Pressemitteilung an Lokalmedien", "Team Reveal 3", "Nader"],
     ["Fr 11.12.", "Paid Ads starten im Umkreis um den Alex", "Team Reveal 4. Spark Ads auf die besten Clips", "Social"],
     ["Sa 12.12.", "Probe Creator Clash Ablauf im Laden", "Team Reveal 5. Duette der Tänzer", "Host, Tanz Lead"],
-    ["So 13.12.", "Rollenliste mit Namen fertig", "Team Reveal 6", "Nader"],
-    ["Mo 14.12.", "Lieferung Druck und Merch prüfen", "Team Reveal 7. Countdown Story: noch 4 Tage", "Betrieb"],
-    ["Di 15.12.", "Technik Test Livestream und Schaufenster Screen", "Team Reveal 8. Creator Box Namen verraten", "Technik"],
+    ["So 13.12.", "Rollenliste mit Namen fertig", "Team Reveal 6. Die sechs Sauce Namen der Teams bleiben geheim", "Nader"],
+    ["Mo 14.12.", "Lieferung Druck und Merch prüfen", "Countdown Story: noch 4 Tage", "Betrieb"],
+    ["Di 15.12.", "Technik Test Livestream und Schaufenster Screen", "Rätsel: Unsere Sauce hat noch keinen Namen", "Technik"],
     ["Mi 16.12.", "Briefing Security, Getränke Team, Camp Zone", "Noch 2 Tage. Camp Zone Regeln als Story", "Nader"],
     ["Do 17.12.", "Abends Aufbau Camp Zone, Generalprobe", "Morgen 10 Uhr. Live vom Aufbau", "alle"],
     ["Fr 18.12.", "Tag 1", "Live jede Stunde, Creator Clash live, Midnight Drop", "alle"],
     ["Sa 19.12.", "Tag 2", "Die Schlange tanzt als Hauptpost, Dance Takeover, Ring Battle", "alle"],
     ["So 20.12.", "Founders Liste und Namen an die Wall", "Aftermovie innerhalb von 48 Stunden", "Video, Social"],
-    ["bis 1.1.", "Box Battle Rangliste täglich aktualisieren", "Creator Reposts, Dance Challenge Gewinner jede Woche", "Social"],
+    ["bis 1.1.", "Sauce Taufe: Wahlurne jeden Abend auszählen, Zwischenstand posten", "Creator rufen zur Wahl auf, Dance Challenge Gewinner jede Woche", "Social"],
   ];
   $("#countdown-tabelle").innerHTML = plan.map(r => `<tr><td class="datum">${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td><td>${r[3]}</td></tr>`).join("");
 
@@ -75,30 +75,30 @@
     ["Fr 16:30", "Tänzer proben mit der Schlange den Crazy Dance", "Tanz Lead"],
     ["Fr 17:00", "Creator Clash beginnt, live im Schaufenster und auf TikTok", "Host, Technik"],
     ["Fr 21:00", "Finale: Dance Off im Boxring", "Host"],
-    ["Fr 21:45", "Siegerehrung, Gürtel, Reveal der Creator Boxen", "Host"],
+    ["Fr 21:45", "Siegerehrung mit Gürtel. Die sechs Teams stellen ihren Namen für die Sauce vor", "Host"],
     ["Fr 22:00", "Creator schenken der Schlange aus, Appell", "Creator Betreuung"],
     ["Fr 23:30", "Founders Ausgabe vorbereiten, Countdown im Livestream", "Founders Ausgabe"],
-    ["Fr 23:59", "Midnight Drop: Türen auf, Founders Cards 001 bis 050, Boxen für Platz 51 bis 200", "alle"],
-    ["Sa 00:00", "Late Night mit DJ bis 2 Uhr", "DJ, Betrieb"],
-    ["Sa 02:00", "Laden zu, Camp Zone bleibt. Nachtcrew: 2 Security, 1 Camp Zone, 1 Getränke", "Nachtcrew"],
-    ["Sa 04:00", "Appell in der Nacht (auch 6 Uhr), Heißgetränke jede volle Stunde", "Nachtcrew"],
+    ["Fr 23:59", "Midnight Drop: Türen auf, Founders Cards 001 bis 025, Boxen für Platz 26 bis 65", "alle"],
+    ["Sa 00:00", "Late Night bis 2 Uhr mit Playlist", "Betrieb"],
+    ["Sa 02:00", "Laden und Camp Zone zu. Nachtruhe bis 7 Uhr, vorher werden keine Plätze vergeben", "Camp Zone Leitung, Security"],
+    ["Sa 07:00", "Camp Zone öffnet wieder, neue Bänder für die zweite Schlange, Heißgetränke", "Camp Zone Leitung"],
     ["Sa 09:00", "Tänzer proben mit der Schlange, Kamera oben einrichten", "Tanz Lead, Video"],
-    ["Sa 11:00", "Türöffnung: die Schlange tanzt. Founders Cards 051 bis 100", "alle"],
-    ["Sa 12:00", "Box Battle startet, Rangliste auf dem Bildschirm", "Betrieb"],
+    ["Sa 11:00", "Türöffnung: die Schlange tanzt. Founders Cards 026 bis 050", "alle"],
+    ["Sa 12:00", "Sauce Taufe startet: jede Bestellung bekommt eine Wahlkarte", "Betrieb"],
     ["Sa 15:00", "Dance Takeover am Alexanderplatz, Zug zum Laden", "Tanz Lead"],
-    ["Sa 17:00", "Ring Battle, Gewinn: Founders Card", "Host, Tänzer"],
+    ["Sa 17:00", "Ring Battle (Tanz), Gewinn: Founders Card Nr. 051", "Host, Tänzer"],
     ["Sa 19:00", "DJ Slaykitty", "DJ"],
     ["Sa 20:00", "Karaoke Battle, 20:30 Floor is Lava Finale", "Host"],
-    ["Sa 22:00", "Ende Camp Zone, Abbau, Founders Liste sichern", "Camp Zone Leitung"],
+    ["Sa 22:00", "Ende, Abbau, Founders Liste sichern", "Camp Zone Leitung"],
   ];
   $("#ablauf-tabelle").innerHTML = ablauf.map(r => `<tr><td class="zeit">${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td></tr>`).join("");
 
   // Kosten
   const ORIGINAL = JSON.parse(JSON.stringify(window.KOSTEN));
-  let K = speicher.get("cf-kosten") || JSON.parse(JSON.stringify(ORIGINAL));
+  let K = speicher.get("cf-kosten2") || JSON.parse(JSON.stringify(ORIGINAL));
   const takt = () => +document.querySelector("input[name=takt]:checked").value;
   const quote = $("#quote"), karten = $("#karten");
-  const zust = speicher.get("cf-szenario");
+  const zust = speicher.get("cf-szenario2");
   if (zust) { quote.value = zust.q; karten.value = zust.k; document.querySelector(`input[name=takt][value="${zust.t}"]`).checked = true; }
 
   function zeichne() {
@@ -123,21 +123,25 @@
     $("#kosten-tabelle").innerHTML = html;
     $("#s-event").textContent = euro(event);
     $("#s-founders").textContent = euro(founders);
-    $("#s-gesamt").textContent = euro((event + founders) * 1.1);
-    speicher.set("cf-szenario", { q: quote.value, k: karten.value, t: takt() });
+    const ges = (event + founders) * (1 + window.PUFFER);
+    $("#s-gesamt").textContent = euro(ges);
+    const d = $("#s-deckel");
+    d.textContent = ges <= window.DECKEL ? `${euro(window.DECKEL - ges)} unter dem Deckel von ${euro(window.DECKEL)}` : `${euro(ges - window.DECKEL)} über dem Deckel von ${euro(window.DECKEL)}`;
+    d.className = ges <= window.DECKEL ? "deckel ok" : "deckel drueber";
+    speicher.set("cf-szenario2", { q: quote.value, k: karten.value, t: takt() });
   }
   $("#kosten-tabelle").addEventListener("change", e => {
     const i = e.target;
     if (!i.dataset.f) return;
     K[i.dataset.g].posten[i.dataset.p][i.dataset.f] = Math.max(0, parseFloat(i.value) || 0);
-    speicher.set("cf-kosten", K);
+    speicher.set("cf-kosten2", K);
     zeichne();
   });
   [quote, karten].forEach(el => el.addEventListener("input", zeichne));
   document.querySelectorAll("input[name=takt]").forEach(el => el.addEventListener("change", zeichne));
   $("#zuruck").addEventListener("click", () => {
-    K = JSON.parse(JSON.stringify(ORIGINAL)); speicher.set("cf-kosten", null);
-    quote.value = 60; karten.value = 105; document.querySelector("input[name=takt][value='52']").checked = true;
+    K = JSON.parse(JSON.stringify(ORIGINAL)); speicher.set("cf-kosten2", null);
+    quote.value = 60; karten.value = 51; document.querySelector("input[name=takt][value='12']").checked = true;
     zeichne();
   });
   $("#csv").addEventListener("click", () => {
@@ -185,9 +189,9 @@
     ["Vermieter: Vorplatz für die Camp Zone, Strom, Öffnung um Mitternacht", "sofort"],
     ["Heizstrahler elektrisch und nur auf privatem Grund. Gas Heizpilze erlaubt der Bezirk Mitte auf Straßenland nicht", "sofort"],
     ["Bezirksamt Mitte: Flashmob am Alex und eventuelle Sondernutzung anmelden. Bearbeitung 2 bis 6 Wochen, deshalb heute", "sofort"],
-    ["Security mit Nachtdienst buchen, Jugendschutz: unter 18 nachts nur mit Eltern in der Schlange", "bis 4.12."],
+    ["Security buchen, Camp Zone nachts von 2 bis 7 Uhr geschlossen, Jugendschutz beachten", "bis 4.12."],
     ["Feuerwehr Merkblatt prüfen: Ist ein Sanitätsdienst Pflicht?", "bis 4.12."],
-    ["Teilnahmebedingungen: Founders Card (nicht übertragbar, 52 Wochen), Schlangen Lotto, Ring Battle, Dance Challenge", "bis 6.12."],
+    ["Teilnahmebedingungen: Founders Card (nicht übertragbar, 12 Boxen in 12 Monaten), Schlangen Lotto, Ring Battle, Sauce Taufe, Dance Challenge", "bis 6.12."],
     ["Verträge mit Creatorn und Tänzern, Posts als Werbung kennzeichnen, auch bei Bezahlung in Essen", "bis 6.12."],
     ["Musik: GEMA anmelden, Lautstärke draußen mit Vermieter klären", "bis 10.12."],
     ["Filmen: Hinweisschilder in der Camp Zone, Livestream datenschutzrechtlich prüfen, Kinder nur mit Einverständnis", "bis 14.12."],
