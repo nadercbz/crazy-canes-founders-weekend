@@ -24,7 +24,12 @@
     if (e.isIntersecting) {
       links.forEach(a => a.classList.toggle("aktiv", a.getAttribute("href") === "#" + e.target.id));
       const akt = links.find(a => a.classList.contains("aktiv"));
-      if (akt) akt.scrollIntoView({ block: "nearest", inline: "nearest" });
+      // nur die Menüleiste seitlich verschieben, nie die Seite (scrollIntoView würde das Seitenscrollen abbrechen)
+      if (akt) {
+        const ul = akt.closest("ul"), li = akt.parentElement;
+        const links_ = li.offsetLeft, rechts = links_ + li.offsetWidth;
+        if (links_ < ul.scrollLeft || rechts > ul.scrollLeft + ul.clientWidth) ul.scrollLeft = links_ - 12;
+      }
     }
   }), { rootMargin: "-45% 0px -50% 0px" });
   links.forEach(a => { const s = document.querySelector(a.getAttribute("href")); if (s) obs.observe(s); });
